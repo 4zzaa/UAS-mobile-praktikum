@@ -128,12 +128,6 @@ Pencarian, filter, dan pengurutan dilakukan pada daftar yang sudah dimuat sehing
 - Jumlah produk, kategori, dan isi katalog mengikuti respons API sehingga dapat berubah.
 - Data merupakan data contoh untuk pembelajaran. Aplikasi tidak menyediakan keranjang, pembayaran, atau transaksi pembelian.
 
-## Penempatan README
-
-Simpan file ini dengan nama `README.md` pada folder utama project, sejajar dengan `pubspec.yaml` serta folder `lib` dan `android`. Jika sudah ada README bawaan Flutter, isi file tersebut dapat diganti dengan dokumentasi ini.
-
-Saat mengunggah project ke GitHub, sertakan `README.md` bersama kode project. File ini menjelaskan aplikasi dan langkah menjalankannya kepada pembaca repositori.
-
 ## Referensi
 
 - [Dokumentasi API produk DummyJSON](https://dummyjson.com/docs/products)
